@@ -1,5 +1,5 @@
 
-Drawing assumptions:
+# Drawing assumptions
 We want probably 60 fps, I would argue 10 fps is a fine compromise for the WORST case
  
  
