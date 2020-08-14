@@ -1,7 +1,10 @@
+Timeline chart is leveraging the PIXI Js library to take advantage of hardware acceleration. This should allow the new implementation of a timeline to be faster than legacy products. 
+
+In terms of actual performance we want probably 60 fps, I would argue 10 fps is a fine compromise for the WORST case
 
 # Drawing assumptions
-We want probably 60 fps, I would argue 10 fps is a fine compromise for the WORST case
- 
+
+The amount of elements shown depends on the screen resolution, here are the maximum possible amounts of elements to show.
  
 |Resolution|Max # states (and textured pixels)|Max # vertexes|Fill rate (mega v/s)|
 |:---------|---------------------------------:|-------------:|-------------------:|
@@ -10,15 +13,13 @@ We want probably 60 fps, I would argue 10 fps is a fine compromise for the WORST
 |1080p|2 M|8 M|80 M|
 |720p|1 M|4 M|40 M|
  
-To give perspective (2020 number):
+To give perspective (2020 numbers):
 
 *    This is the worst case, it is very very hard to achieve
 *    An old laptop or modern tablet should handle 720p
 *    A new laptop should handle 1080p
 *    A gaming console or desktop computer should handle 1440p
 *    A top notch PC can handle 4K
-
- 
  
 Optimisations that come to mind:
 Note: these optimizations will not accelerate the "average case" only degenerate cases.
@@ -27,6 +28,7 @@ Note: these optimizations will not accelerate the "average case" only degenerate
 *    We can also apply a "Zebra optimisation": one state is full and the other draws over. So we can make alternating colours draw as surfaces. So in some cases we can divide by 2 another time.
 *    Finally we can draw to a back buffer and over-render, then keep the image as a surface. Then panning will be trivial, we will lose in terms of memory usage and we will suffer aliasing issues with this.
 *    Check that we wait for VSync to avoid tearing issues. (we might already do that.)
+*    It appears that PIXI is single threaded and uses OpenGL in a single threaded way, this may lead to CPU bottlenecks.
 *    **Finally we should avoid pre-mature optimisations I wrote them to show that we know there is work that can be done if needed on the software side.**
 
 
