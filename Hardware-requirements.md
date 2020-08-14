@@ -38,8 +38,10 @@ https://pixijs.io/bunny-mark/
 |:--|--:|-----:|----:|
 |[Intel i7-4610M](https://ark.intel.com/content/www/us/en/ark/products/80345/intel-core-i7-4610m-processor-4m-cache-up-to-3-70-ghz.html) | [Intel HD Graphics 4600](https://www.techpowerup.com/gpu-specs/hd-graphics-4600.c1994) | Firefox 79 | 2-3|
 |[Intel i7-4610M](https://ark.intel.com/content/www/us/en/ark/products/80345/intel-core-i7-4610m-processor-4m-cache-up-to-3-70-ghz.html) | [Radeon HD 8790M](https://www.techpowerup.com/gpu-specs/radeon-hd-8790m.c1798) | Firefox 79 | 9-10|
-|[AMD Ryzen 2700](https://en.wikipedia.org/wiki/Ryzen#CPUs_3)| [Radeon RX 570](https://www.techpowerup.com/gpu-specs/radeon-rx-570.c2939)|Firefox 79| 15|
-|[AMD Ryzen 2700](https://en.wikipedia.org/wiki/Ryzen#CPUs_3)| [Radeon RX 570](https://www.techpowerup.com/gpu-specs/radeon-rx-570.c2939) underclocked at 300 MHz|Firefox 79| 15|
-|[AMD Ryzen 2700](https://en.wikipedia.org/wiki/Ryzen#CPUs_3)| [Radeon RX 570](https://www.techpowerup.com/gpu-specs/radeon-rx-570.c2939)|Chromium  84| 17|
-|[AMD Ryzen 2700](https://en.wikipedia.org/wiki/Ryzen#CPUs_3)| [Radeon RX 570](https://www.techpowerup.com/gpu-specs/radeon-rx-570.c2939) 300 MHz|Chromium 84| 17|
-|[AMD Ryzen 2700](https://en.wikipedia.org/wiki/Ryzen#CPUs_3) @ 2.00 GHz| [Radeon RX 570](https://www.techpowerup.com/gpu-specs/radeon-rx-570.c2939) 300 MHz|Chromium 84| 12|
+|[AMD Ryzen 2700](https://en.wikipedia.org/wiki/Ryzen#CPUs_3) @ 4.00 GHz| [Radeon RX 570](https://www.techpowerup.com/gpu-specs/radeon-rx-570.c2939) @ 1.2 GHz |Firefox 79| 15|
+|[AMD Ryzen 2700](https://en.wikipedia.org/wiki/Ryzen#CPUs_3) @ 4.00 GHz| [Radeon RX 570](https://www.techpowerup.com/gpu-specs/radeon-rx-570.c2939) @ 300 MHz|Firefox 79| 15|
+|[AMD Ryzen 2700](https://en.wikipedia.org/wiki/Ryzen#CPUs_3) @ 4.00 GHz| [Radeon RX 570](https://www.techpowerup.com/gpu-specs/radeon-rx-570.c2939) @ 1.2 GHz |Chromium  84| 17|
+|[AMD Ryzen 2700](https://en.wikipedia.org/wiki/Ryzen#CPUs_3) @ 4.00 GHz| [Radeon RX 570](https://www.techpowerup.com/gpu-specs/radeon-rx-570.c2939) @ 300 MHz|Chromium 84| 17|
+|[AMD Ryzen 2700](https://en.wikipedia.org/wiki/Ryzen#CPUs_3) @ 2.00 GHz| [Radeon RX 570](https://www.techpowerup.com/gpu-specs/radeon-rx-570.c2939) @ 300 MHz|Chromium 84| 12|
+
+Conclusions: you need a GPU, but it is definitely single thread performance limited as a benchmark, it should be treated as a sanity, not bandwidth test.
