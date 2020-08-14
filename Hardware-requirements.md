@@ -47,4 +47,4 @@ https://pixijs.io/bunny-mark/
 |[AMD Ryzen 2700](https://en.wikipedia.org/wiki/Ryzen#CPUs_3) @ 2.00 GHz| [Radeon RX 570](https://www.techpowerup.com/gpu-specs/radeon-rx-570.c2939) @ 300 MHz|Chromium 84| 12|
 |[AMD Ryzen 2700](https://en.wikipedia.org/wiki/Ryzen#CPUs_3) @ 2.00 GHz| [Radeon RX 570](https://www.techpowerup.com/gpu-specs/radeon-rx-570.c2939) @ 1.2 GHz|Chromium 84| 12|
 
-Conclusions: you need a GPU, but it is definitely single thread performance limited as a benchmark, it should be treated as a sanity, not bandwidth test.
+Conclusions: you need a GPU, but it is definitely single thread performance limited as a benchmark, it should be treated as a sanity test, not bandwidth test.
