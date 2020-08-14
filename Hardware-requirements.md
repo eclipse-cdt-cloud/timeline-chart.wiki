@@ -20,14 +20,14 @@ To give perspective (2020 number):
 
  
  
-optimisations that come to mind:
+Optimisations that come to mind:
 Note: these optimizations will not accelerate the "average case" only degenerate cases.
 
 *    On the software side a quick optimisation is "if a state is one pixel wide, draw a line" this will divide the number of vertexes by 2
 *    We can also apply a "Zebra optimisation": one state is full and the other draws over. So we can make alternating colours draw as surfaces. So in some cases we can divide by 2 another time.
 *    Finally we can draw to a back buffer and over-render, then keep the image as a surface. Then panning will be trivial, we will lose in terms of memory usage and we will suffer aliasing issues with this.
 *    Check that we wait for VSync to avoid tearing issues. (we might already do that.)
-*    Finally we should avoid pre-mature optimisations I wrote them to show that we know there is work that can be done if needed on the software side.
+*    **Finally we should avoid pre-mature optimisations I wrote them to show that we know there is work that can be done if needed on the software side.**
 
 
 The benchmark I would suggest looking at is bunny-mark. It scales really poorly (I tried it on several PCs and the results are not linear), but it uses pixiJS.
