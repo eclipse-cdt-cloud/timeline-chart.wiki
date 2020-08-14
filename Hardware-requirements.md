@@ -35,6 +35,7 @@ The benchmark I would suggest looking at is bunny-mark. It scales really poorly 
 https://pixijs.io/bunny-mark/
 
 |CPU|GPU|Browser|Bunny Mark FPS|
+|:--|--:|-----:|----:|
 |[Intel i7-4610M](https://ark.intel.com/content/www/us/en/ark/products/80345/intel-core-i7-4610m-processor-4m-cache-up-to-3-70-ghz.html) | [Intel HD Graphics 4600](https://www.techpowerup.com/gpu-specs/hd-graphics-4600.c1994) | Firefox 79 | 2-3|
 |[Intel i7-4610M](https://ark.intel.com/content/www/us/en/ark/products/80345/intel-core-i7-4610m-processor-4m-cache-up-to-3-70-ghz.html) | [Radeon HD 8790M](https://www.techpowerup.com/gpu-specs/radeon-hd-8790m.c1798) | Firefox 79 | 9-10|
 |[AMD Ryzen 2700](https://en.wikipedia.org/wiki/Ryzen#CPUs_3)| [Radeon RX 570](https://www.techpowerup.com/gpu-specs/radeon-rx-570.c2939)|Firefox 79| 15-20|
