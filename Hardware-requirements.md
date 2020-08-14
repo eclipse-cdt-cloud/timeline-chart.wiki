@@ -57,5 +57,8 @@ https://pixijs.io/bunny-mark/
 |[Intel i5-4690k](https://ark.intel.com/content/www/us/en/ark/products/80811/intel-core-i5-4690k-processor-6m-cache-up-to-3-90-ghz.html) @ 4.5ghz|[Geforce GTX 1080Ti](https://www.techpowerup.com/gpu-specs/geforce-gtx-1080-ti.c2877)|Edge|21|
 |[Intel i7-8700K](https://ark.intel.com/content/www/us/en/ark/products/126684/intel-core-i7-8700k-processor-12m-cache-up-to-4-70-ghz.html)|[Geforce RTX 2080 Ti](https://www.techpowerup.com/gpu-specs/geforce-rtx-2080-ti.c3305)|Chrome 84|23|
 |[Intel i7-8700K](https://ark.intel.com/content/www/us/en/ark/products/126684/intel-core-i7-8700k-processor-12m-cache-up-to-4-70-ghz.html)|[Geforce RTX 2080 Ti](https://www.techpowerup.com/gpu-specs/geforce-rtx-2080-ti.c3305)|Edge|26|
+|[Intel i5-7600k]()|[Geforce RTX 2070 super]|Chrome|27|
+|[Intel i7-8850H] @ 2.60 ghz||[Quadro P3200|Edge]|14|
+|2x [Intel Xeon E5-2697 V3]|Quadro K620|firefox 79|16|
 
 Conclusions: you need a GPU, but it is definitely single thread performance limited as a benchmark, it should be treated as a sanity test, not bandwidth test.
