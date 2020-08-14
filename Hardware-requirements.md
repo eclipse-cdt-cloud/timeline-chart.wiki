@@ -57,7 +57,7 @@ https://pixijs.io/bunny-mark/
 |[Intel i5-4690k](https://ark.intel.com/content/www/us/en/ark/products/80811/intel-core-i5-4690k-processor-6m-cache-up-to-3-90-ghz.html) @ 4.5ghz|[Geforce GTX 1080Ti](https://www.techpowerup.com/gpu-specs/geforce-gtx-1080-ti.c2877)|Edge|21|
 |[Intel i7-8700K](https://ark.intel.com/content/www/us/en/ark/products/126684/intel-core-i7-8700k-processor-12m-cache-up-to-4-70-ghz.html)|[Geforce RTX 2080 Ti](https://www.techpowerup.com/gpu-specs/geforce-rtx-2080-ti.c3305)|Chrome 84|23|
 |[Intel i7-8700K](https://ark.intel.com/content/www/us/en/ark/products/126684/intel-core-i7-8700k-processor-12m-cache-up-to-4-70-ghz.html)|[Geforce RTX 2080 Ti](https://www.techpowerup.com/gpu-specs/geforce-rtx-2080-ti.c3305)|Edge|26|
-|[Intel i5-7600k]()|[Geforce RTX 2070 super]|Chrome|27|
+|[Intel i5-7600k](https://ark.intel.com/content/www/us/en/ark/products/97144/intel-core-i5-7600k-processor-6m-cache-up-to-4-20-ghz.html) @ 5 GHz|[Geforce RTX 2070 super](https://www.techpowerup.com/gpu-specs/geforce-rtx-2070-super.c3440)|Chrome|27|
 |[Intel i7-8850H](https://ark.intel.com/content/www/us/en/ark/products/134899/intel-core-i7-8850h-processor-9m-cache-up-to-4-30-ghz.html) @ 2.60 ghz|[Quadro P3200](https://www.techpowerup.com/gpu-specs/quadro-p3200-mobile.c3147)|Edge|14|
 |2x [Intel Xeon E5-2697 V3](https://ark.intel.com/content/www/us/en/ark/products/81059/intel-xeon-processor-e5-2697-v3-35m-cache-2-60-ghz.html)|[Quadro K620](https://www.techpowerup.com/gpu-specs/quadro-k620.c2600)|firefox 79|16|
 
