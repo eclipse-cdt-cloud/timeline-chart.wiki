@@ -54,6 +54,8 @@ https://pixijs.io/bunny-mark/
 |[Intel i9-9750H](https://ark.intel.com/content/www/us/en/ark/products/191045/intel-core-i7-9750h-processor-12m-cache-up-to-4-50-ghz.html) @ 4.5 GHz|[Quadro T1000](https://www.techpowerup.com/gpu-specs/quadro-t1000-mobile.c3435)|Chrome 84|19|
 |[Intel i7-6700K](https://ark.intel.com/content/www/us/en/ark/products/88195/intel-core-i7-6700k-processor-8m-cache-up-to-4-20-ghz.html) @ 4.0 GHz|[Geforce GTX 1070](https://www.techpowerup.com/gpu-specs/geforce-gtx-1070.c2840)|Chrome 84.0.4147.105|20|
 |[Snapdragon 855](https://en.wikichip.org/wiki/qualcomm/snapdragon_800/855) @ 655 GHz|[Adreno 640](https://en.wikichip.org/wiki/qualcomm/adreno_640_gpu)|Edge Chromium|14|
-
+|[Intel i5-4690k](https://ark.intel.com/content/www/us/en/ark/products/80811/intel-core-i5-4690k-processor-6m-cache-up-to-3-90-ghz.html) @ 4.5ghz|[Geforce GTX 1080Ti](https://www.techpowerup.com/gpu-specs/geforce-gtx-1080-ti.c2877)|Edge|21|
+|[Intel i7-8700K](https://ark.intel.com/content/www/us/en/ark/products/126684/intel-core-i7-8700k-processor-12m-cache-up-to-4-70-ghz.html)|[Geforce RTX 2080 Ti](https://www.techpowerup.com/gpu-specs/geforce-rtx-2080-ti.c3305)|Chrome 84|23|
+|[Intel i7-8700K](https://ark.intel.com/content/www/us/en/ark/products/126684/intel-core-i7-8700k-processor-12m-cache-up-to-4-70-ghz.html)|[Geforce RTX 2080 Ti](https://www.techpowerup.com/gpu-specs/geforce-rtx-2080-ti.c3305)|Edge|26|
 
 Conclusions: you need a GPU, but it is definitely single thread performance limited as a benchmark, it should be treated as a sanity test, not bandwidth test.
