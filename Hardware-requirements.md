@@ -30,7 +30,7 @@ Note: these optimizations will not accelerate the "average case" only degenerate
 *    **Finally we should avoid pre-mature optimisations I wrote them to show that we know there is work that can be done if needed on the software side.**
 
 
-The benchmark I would suggest looking at is bunny-mark. It scales really poorly (I tried it on several PCs and the results are not linear), but it uses pixiJS.
+Benchmark: bunny-mark is available by default with PIXI js. It scales really poorly (I tried it on several PCs and the results are not linear), but it uses pixiJS.
 
 https://pixijs.io/bunny-mark/
 
