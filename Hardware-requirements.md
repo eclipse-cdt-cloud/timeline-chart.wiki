@@ -58,7 +58,7 @@ https://pixijs.io/bunny-mark/
 |[Intel i7-8700K](https://ark.intel.com/content/www/us/en/ark/products/126684/intel-core-i7-8700k-processor-12m-cache-up-to-4-70-ghz.html)|[Geforce RTX 2080 Ti](https://www.techpowerup.com/gpu-specs/geforce-rtx-2080-ti.c3305)|Chrome 84|23|
 |[Intel i7-8700K](https://ark.intel.com/content/www/us/en/ark/products/126684/intel-core-i7-8700k-processor-12m-cache-up-to-4-70-ghz.html)|[Geforce RTX 2080 Ti](https://www.techpowerup.com/gpu-specs/geforce-rtx-2080-ti.c3305)|Edge|26|
 |[Intel i5-7600k]()|[Geforce RTX 2070 super]|Chrome|27|
-|[Intel i7-8850H] @ 2.60 ghz|[Quadro P3200]|Edge|14|
-|2x [Intel Xeon E5-2697 V3]|Quadro K620|firefox 79|16|
+|[Intel i7-8850H](https://ark.intel.com/content/www/us/en/ark/products/134899/intel-core-i7-8850h-processor-9m-cache-up-to-4-30-ghz.html) @ 2.60 ghz|[Quadro P3200](https://www.techpowerup.com/gpu-specs/quadro-p3200-mobile.c3147)|Edge|14|
+|2x [Intel Xeon E5-2697 V3](https://ark.intel.com/content/www/us/en/ark/products/81059/intel-xeon-processor-e5-2697-v3-35m-cache-2-60-ghz.html)|[Quadro K620](https://www.techpowerup.com/gpu-specs/quadro-k620.c2600)|firefox 79|16|
 
 Conclusions: you need a GPU, but it is definitely single thread performance limited as a benchmark, it should be treated as a sanity test, not bandwidth test.
