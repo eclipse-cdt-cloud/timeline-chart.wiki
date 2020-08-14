@@ -48,8 +48,9 @@ https://pixijs.io/bunny-mark/
 |[AMD Ryzen 2700](https://en.wikipedia.org/wiki/Ryzen#CPUs_3) @ 2.00 GHz| [Radeon RX 570](https://www.techpowerup.com/gpu-specs/radeon-rx-570.c2939) @ 1.2 GHz|Chromium 84| 12|
 |[Intel i7-3770k](https://ark.intel.com/content/www/us/en/ark/products/65523/intel-core-i7-3770k-processor-8m-cache-up-to-3-90-ghz.html)|[Radeon RX 570](https://www.techpowerup.com/gpu-specs/radeon-rx-570.c2939)|Firefox|6-16|
 |[Intel i7-7770k](https://ark.intel.com/content/www/us/en/ark/products/97129/intel-core-i7-7700k-processor-8m-cache-up-to-4-50-ghz.html) @ 4.2 Ghz|[Geforce GTX 1080Ti]|Brave (chromium)|23|
-|[Intel i5-6200U](https://ark.intel.com/content/www/us/en/ark/products/186605/intel-core-i9-9900k-processor-16m-cache-up-to-5-00-ghz.html) @ 2.3 GHz|Builtin|Chrome 84|11|
+|[Intel i5-6200U](https://ark.intel.com/content/www/us/en/ark/products/88193/intel-core-i5-6200u-processor-3m-cache-up-to-2-80-ghz.html) @ 2.8 GHz| Intel® HD Graphics 520|Chrome 84|11|
 |[Intel i9-9750H](https://ark.intel.com/content/www/us/en/ark/products/191045/intel-core-i7-9750h-processor-12m-cache-up-to-4-50-ghz.html) @ 4.5 GHz|Quadro T1000|Chrome 84|19|
+
 
 
 Conclusions: you need a GPU, but it is definitely single thread performance limited as a benchmark, it should be treated as a sanity test, not bandwidth test.
